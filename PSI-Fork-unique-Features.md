@@ -1,7 +1,8 @@
 * General
-* How to displaying the feedback Module
-* Filter by indicator
-* Filter by technical area
+* How to displaying the feedback module
+* Home feedback screen
+* Filtering by "Critical"
+* Filtering by "Non Critical"
 * "Show only failed" option
 * The sharing feature
  
