@@ -2,7 +2,8 @@
 * <a href="#Displaying"> Displaying the feedback module </a>
 * <a href="#VS"> The feedback screen for HNQIS and RDQA </a>
 
-<a href="#Top"></a>
+<a name="top"></a>
+
 
 # <a name="General"> General </a>
 
@@ -30,6 +31,6 @@ For more information about the functionality of each interface you can read thei
 1. // Pending HNQIS Feedback Wiki
 2. [RDQA](https://github.com/psi-org/rdqa/wiki/PSI-Android-unique-features)
 
-<a name="Top"> To the top </a>
+<a href="#top">To the top</a>
 
 
