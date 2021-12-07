@@ -33,7 +33,7 @@ You can see here the different versions of the Fork App that currently have been
 |Released on|July 9, 2020|
 |Features|Merged with latest 2.1.2 official UiO code.|
 |Bug fixing|Fix indicators engine calculations - SUM and AVG operations use all Data Values for a TEI|
-|APK|[2.1.2 APK](https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.1.2/dhis2-v2.1.2-psi-fork-1-psi-debug.apk{:target="_blank"})|
+|APK|[2.1.2 APK](https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.1.2/dhis2-v2.1.2-psi-fork-1-psi-debug.apk)|
 
 
 
