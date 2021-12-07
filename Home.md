@@ -13,4 +13,3 @@
      * [RDQA Interface vs HNQIS Interface](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-the-feedback-screen-for-hnqis-and-rdqa-)
 
 * [Release History](https://github.com/MCastro720/dhis2-android-fork/wiki/Release-History)
-     * <a href="V2.4.2"> Version 2.4.2 </a>
