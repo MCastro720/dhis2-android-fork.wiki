@@ -1,6 +1,6 @@
 * <a href="#General"> General </a>
-* <a href="#Displaying the feedback module"> Displaying the feedback module </a>
-* <a href="#The feedback screen for HNQIS and RDQA"> The feedback screen for HNQIS and RDQA </a>
+* <a href="#Displaying"> Displaying the feedback module </a>
+* <a href="#VS"> The feedback screen for HNQIS and RDQA </a>
 
 <a href="#Top"></a>
 
@@ -12,7 +12,7 @@ _This is the HNQIS feedback interface_
 
 As of Nov 2021, PSI’s app has extra functionality that will display an extra ‘feedback’ tab when a Program of type “HNQIS” or “RDQA”. This tab provides extra information to the user in understanding the correct execution of related procedures, allowing him/ her to filter the areas that are most in need of feedback.
 
-# <a name="Displaying the feedback module"> How to display the Feedback module </a>
+# <a name="Displaying"> How to display the Feedback module </a>
 To active the feedback module (_See the left image above_):
 1. Open the program and select or create an assessment
 2. In the dasboard, click on the 3 dot menu at the top right corner.
@@ -23,7 +23,7 @@ To active the feedback module (_See the left image above_):
 
 _This is the RDQA feedback interface_
 
-# <a name="The feedback screen for HNQIS and RDQA"> The feedback screen for HNQIS and RDQA </a>
+# <a name="VS"> The feedback screen for HNQIS and RDQA </a>
 Once you have clicked the feedback option you will see the main feedback screen. This one will have different user interfaces according to the program type that you are using. 
 
 For more information about the functionality of each interface you can read their corresponding Wikis :
