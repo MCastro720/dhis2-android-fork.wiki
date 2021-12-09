@@ -7,6 +7,7 @@
 
 
 # <a name="General"> General </a>
+// Agregar información acerca de que provee el Feedback tab
 
 <img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Feedback.jpeg" width="460" height="420">
 
