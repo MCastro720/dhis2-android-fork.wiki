@@ -28,8 +28,8 @@ _This is the RDQA feedback interface_
 # <a name="VS"> The feedback screen for HNQIS and RDQA </a>
 Once you have clicked the feedback option you will see the main feedback screen. This one will have different user interfaces according to the program type that you are using. 
 
-For more information about the functionality of each interface you can read their corresponding Wikis :
-1. // Pending HNQIS Feedback Wiki
+For more information about the functionality of each interface you can read their corresponding Documentation :
+1. HNQIS 2.0
 2. [RDQA](https://github.com/psi-org/rdqa/wiki/PSI-Android-unique-features)
 
 <a href="#top">To the top</a>
