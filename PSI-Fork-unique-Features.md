@@ -9,7 +9,7 @@
 # <a name="General"> General </a>
 // Agregar información acerca de que provee el Feedback tab como vendiendo 
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Feedback.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/feedback%20hnqis.jpeg" width="460" height="420">
 
 _This is the HNQIS feedback interface_
 
@@ -22,7 +22,7 @@ To active the feedback module (_See the left image below_):
 3. Select _**Feedback**_ Option
 
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Feedback%20RDQA.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/feedback%20rdqa.jpeg" width="460" height="420">
 
 _This is the RDQA feedback interface_
 
