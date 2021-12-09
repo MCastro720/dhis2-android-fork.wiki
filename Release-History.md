@@ -1,6 +1,6 @@
 <a name="top"> </a>
 
-You can see here the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
+This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 
 |Version 2.4.2 ||
 |-------------------------------------|-------------|
