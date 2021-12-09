@@ -2,7 +2,7 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 
-// poner Enlaces en cada version
+// poner Enlaces en cada version , separar tablas 
 |Version 2.4.2||
 |-------------------------------------|-------------|
 |Released on|Aug 20, 2021|
