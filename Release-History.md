@@ -2,7 +2,8 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 
-|Version 2.4.2 ||
+// poner Enlaces en cada version
+|Version 2.4.2||
 |-------------------------------------|-------------|
 |Released on|Aug 20, 2021|
 |Features|  2.4.2 official code merged (moving feedback to an option in thetop-right menu)<br/> - Sharing feedback message URL changed <br/> - Custom label for event's name removed|
