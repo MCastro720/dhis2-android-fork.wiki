@@ -12,7 +12,7 @@
 
 _This is the HNQIS feedback interface_
 
-As of Nov 2021, PSI’s app has extra functionality that will display an extra ‘feedback’ tab when a Program of type “HNQIS” or “RDQA”. This tab provides extra information to the user in understanding the correct execution of related procedures, allowing him/ her to filter the areas that are most in need of feedback.
+As of Nov 2021, PSI’s app has extra functionality that will display an ‘feedback’ tab located on the 3 dots menu when a Program of type “HNQIS” or “RDQA”. This tab provides information to the user in understanding the correct execution of related procedures, allowing him/ her to filter the areas that are most in need of feedback.
 
 # <a name="Displaying"> How to display the Feedback module </a>
 To active the feedback module (_See the left image above_):
