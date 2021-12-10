@@ -8,9 +8,9 @@
 
      * [General info](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-general-)
 
-     * [What can i do on this Module?](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-what-can-i-do-on-feedback-module--)
+     * [What can i do on Feedback Module ?](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-what-can-i-do-on-feedback-module--)
 
-     * [How to display the Feedback module](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-how-to-display-the-feedback-module-)
+     * [How to display this module](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-how-to-display-the-feedback-module-)
 
 
      * [RDQA Interface vs HNQIS Interface](https://github.com/MCastro720/dhis2-android-fork/wiki/PSI-Fork-unique-Features#-the-feedback-screen-for-hnqis-and-rdqa-)
